@@ -16,8 +16,10 @@
 
 ## 📊 GitHub Stats
 
-![Shashank's GitHub stats](https://github-readme-stats.vercel.app/api?username=ShashankByalla&show_icons=true&theme=dark&hide_border=true&count_private=true)
+![Shashank's GitHub stats](https://github-readme-stats.vercel.app/api?username=ShashankByalla&show_icons=true&theme=dark&hide_border=true&count_private=true&cache_seconds=1800)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ShashankByalla&layout=compact&theme=dark&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ShashankByalla&layout=compact&theme=dark&hide_border=true&cache_seconds=1800)
 
-![GitHub Streak](https://streak-stats.demolab.com?user=ShashankByalla&theme=dark&hide_border=true)
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=ShashankByalla&theme=dark&hide_border=true)
+
+![Profile Views](https://komarev.com/ghpvc/?username=ShashankByalla&color=blue&style=flat)
