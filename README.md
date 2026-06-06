@@ -25,5 +25,5 @@
 ![Profile Views](https://komarev.com/ghpvc/?username=ShashankByalla&color=blue&style=flat&label=Profile+Views)
 
 ## 🔗 Connect With Me
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat&logo=linkedin)](https://linkedin.com/in/your-linkedin)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat&logo=linkedin)](https://www.linkedin.com/in/shashankbyalla/)
 [![Email](https://img.shields.io/badge/Email-Contact-D14836?style=flat&logo=gmail)](mailto:shashank.byalla59@gmail.com)
