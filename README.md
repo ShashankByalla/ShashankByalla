@@ -15,4 +15,9 @@
 ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat&logo=terraform&logoColor=white)
 
 ## 📊 GitHub Stats
-![Shashank's GitHub stats](https://github-readme-stats.vercel.app/api?username=ShashankByalla&show_icons=true&theme=dark)
+
+![Shashank's GitHub stats](https://github-readme-stats.vercel.app/api?username=ShashankByalla&show_icons=true&theme=dark&hide_border=true&count_private=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ShashankByalla&layout=compact&theme=dark&hide_border=true)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=ShashankByalla&theme=dark&hide_border=true)
